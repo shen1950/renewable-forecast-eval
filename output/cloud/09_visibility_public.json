@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "data": {
+    "name": "renewable-forecast-eval",
+    "visibility": "public"
+  },
+  "notice": {
+    "billing": {
+      "balance": {
+        "amount": "0.00",
+        "currency": "CNY"
+      },
+      "sufficient": false
+    }
+  },
+  "meta": {
+    "request_id": "86433324-8c96-4f4b-bdc9-e82c450849e8",
+    "cli_version": "3.2.0",
+    "cli_commit": "0f75930f24ecb6f4ab4f74e9759e0b37f085a6ad",
+    "cli_modified": false,
+    "command": "bohr skills visibility",
+    "duration_ms": 262,
+    "timestamp": 1797534331
+  }
+}

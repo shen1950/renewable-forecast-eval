@@ -10,3 +10,5 @@ output/lint-working/
 output/lint-cloud-stage/
 output/lint-working.json
 output/lint-cloud-stage.json
+output/zip/
+output/github-push-receipt.json

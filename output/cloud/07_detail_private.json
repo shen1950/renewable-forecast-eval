@@ -1,0 +1,131 @@
+{
+  "ok": true,
+  "data": {
+    "authMode": null,
+    "canEdit": true,
+    "canTransferOwnership": true,
+    "certified": false,
+    "certifiedAt": null,
+    "certifiedBy": null,
+    "componentBuildError": null,
+    "componentBundleUrl": null,
+    "componentCssUrl": null,
+    "componentManifest": null,
+    "componentStatus": "none",
+    "currentPublishedVersionId": "skillver_kxBnEYBR0p4N84tfxPjR0axA",
+    "files": [
+      {
+        "name": "SKILL.md",
+        "path": "SKILL.md",
+        "type": "file"
+      },
+      {
+        "children": [
+          {
+            "name": "csv-schema.md",
+            "path": "references/csv-schema.md",
+            "type": "file"
+          },
+          {
+            "name": "leakage-rules.md",
+            "path": "references/leakage-rules.md",
+            "type": "file"
+          },
+          {
+            "name": "metrics.md",
+            "path": "references/metrics.md",
+            "type": "file"
+          },
+          {
+            "name": "report-interpretation.md",
+            "path": "references/report-interpretation.md",
+            "type": "file"
+          }
+        ],
+        "name": "references",
+        "path": "references",
+        "type": "directory"
+      },
+      {
+        "children": [
+          {
+            "name": "forecast_eval.py",
+            "path": "scripts/forecast_eval.py",
+            "type": "file"
+          },
+          {
+            "name": "README.md",
+            "path": "scripts/README.md",
+            "type": "file"
+          }
+        ],
+        "name": "scripts",
+        "path": "scripts",
+        "type": "directory"
+      },
+      {
+        "children": [
+          {
+            "name": "test_forecast_eval.py",
+            "path": "tests/test_forecast_eval.py",
+            "type": "file"
+          }
+        ],
+        "name": "tests",
+        "path": "tests",
+        "type": "directory"
+      },
+      {
+        "name": "LICENSE",
+        "path": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file"
+      }
+    ],
+    "manifest": {
+      "configSchema": [],
+      "description": "对风电/光伏出力预测结果与实测数据（CSV）计算评测指标（MAE、RMSE、nRMSE、准确率、合格率、MAPE 零值保护、Bias、相关系数、持续预测基线 skill score、可选方向性/混淆矩阵）并按站点/日/时段分组汇总，同时用启发式规则检查数据泄漏与口径缺失（时间陈旧/乱序/重复、训练测试交叉、特征疑似含实测或未来信息、归一化参数跨集、容量/提前期缺失），输出中文问题清单与 JSON/Markdown 报告；当用户要求评估风光功率预测精度、算预测准确率/合格率、对比持续基线、检查预测评测是否存在数据泄漏或口径问题时使用。不触发于训练预测模型/调参本身、天气数值预报模式运行、单纯的数据清洗或格式转换（非 CSV 的 Excel/数据库/图片不直接处理）、以及替代电网/合同方对考核口径的最终裁定。",
+      "l0": "对风电/光伏出力预测结果与实测数据（CSV）计算评测指标（MAE、RMSE、nRMSE、准确率、合格率、MAPE 零值保护、Bias、相关系数、持续预测基线 skill score、可选方向性/混淆矩阵）并按站点/日/时段分组汇总，同时用启发式规则检查数据泄漏与口径缺失（时间陈旧/乱序/重复、训练测试交叉、特征疑似含实测或未来信息、归一化参数跨集、容量/提前期缺失），输出中文问题清单与 JSON/Markdown 报告；当用户要求评估风光功率预测精度、算预测准确率/合格率、对比持续基线、检查预测评测是否存在数据泄漏或口径问题时使用。不触发于训练预测模型/调参本身、天气数值预报模式运行、单纯的数据清洗或格式转换（非 CSV 的 Excel/数据库/图片不直接处理）、以及替代电网/合同方对考核口径的最终裁定。",
+      "l1": "对风电/光伏出力预测结果与实测数据（CSV）计算评测指标（MAE、RMSE、nRMSE、准确率、合格率、MAPE 零值保护、Bias、相关系数、持续预测基线 skill score、可选方向性/混淆矩阵）并按站点/日/时段分组汇总，同时用启发式规则检查数据泄漏与口径缺失（时间陈旧/乱序/重复、训练测试交叉、特征疑似含实测或未来信息、归一化参数跨集、容量/提前期缺失），输出中文问题清单与 JSON/Markdown 报告；当用户要求评估风光功率预测精度、算预测准确率/合格率、对比持续基线、检查预测评测是否存在数据泄漏或口径问题时使用。不触发于训练预测模型/调参本身、天气数值预报模式运行、单纯的数据清洗或格式转换（非 CSV 的 Excel/数据库/图片不直接处理）、以及替代电网/合同方对考核口径的最终裁定。",
+      "name": "renewable-forecast-eval",
+      "permissions": [],
+      "type": "local",
+      "version": "1.0.0"
+    },
+    "owner": {
+      "displayName": "Reinforcement-Learning",
+      "kind": "user",
+      "userId": "4804434"
+    },
+    "presentation": {
+      "descriptionZh": null,
+      "nameZh": null
+    },
+    "scixVisible": false,
+    "source": "upload",
+    "stableSkillId": 2589,
+    "versioningState": "ready"
+  },
+  "notice": {
+    "billing": {
+      "balance": {
+        "amount": "0.00",
+        "currency": "CNY"
+      },
+      "sufficient": false
+    }
+  },
+  "meta": {
+    "request_id": "6aa8b798-6500-4ae3-b9af-4a094d36d695",
+    "cli_version": "3.2.0",
+    "cli_commit": "0f75930f24ecb6f4ab4f74e9759e0b37f085a6ad",
+    "cli_modified": false,
+    "command": "bohr skills detail",
+    "duration_ms": 476,
+    "timestamp": 1797534323
+  }
+}
