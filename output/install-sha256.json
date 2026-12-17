@@ -1,0 +1,57 @@
+{
+  "target": "~/.bohrium/skills/renewable-forecast-eval",
+  "file_count": 10,
+  "mismatches": [],
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 1093,
+      "sha256": "516487c08c2ee7ab2d288045fec5edcdeb0fdffa63956fc201af2f3f658d8537"
+    },
+    {
+      "file": "README.md",
+      "bytes": 9079,
+      "sha256": "78a37b3761bdd72fcd017a567d6dc9e8fa2c5b3d846687d9408b60fe29ef9dd7"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 13579,
+      "sha256": "a413e3c4875191224779bcce4bf53e1a736940547636350e34a805d8abbfce11"
+    },
+    {
+      "file": "references/csv-schema.md",
+      "bytes": 5131,
+      "sha256": "f0bb9823c61d138da5f9d8094980901bd6b5729faf6a4df86dcbf9ea4b7fdd46"
+    },
+    {
+      "file": "references/leakage-rules.md",
+      "bytes": 8870,
+      "sha256": "fb4ab10d7d10f68f31697247fd6861534f0b7a06ee976eabaa78d85e07ef6e45"
+    },
+    {
+      "file": "references/metrics.md",
+      "bytes": 9820,
+      "sha256": "ca209e09115dbf4ce1440036a967b95277d3feff8ebd782e26a140462c6e3ed4"
+    },
+    {
+      "file": "references/report-interpretation.md",
+      "bytes": 7215,
+      "sha256": "0adfd9bf9c62b87adbf2d27794687bee73d9bcd5c9583f08a6262aaf6b270363"
+    },
+    {
+      "file": "scripts/README.md",
+      "bytes": 1925,
+      "sha256": "510ee93d31a7262fb8907c59bd4394b2f765c701b066c071ab612e7b3e94a7f0"
+    },
+    {
+      "file": "scripts/forecast_eval.py",
+      "bytes": 55520,
+      "sha256": "c8251ffd9631ec91c4f6571d8285a1e44826288e490e0930c207fae2d026fd0a"
+    },
+    {
+      "file": "tests/test_forecast_eval.py",
+      "bytes": 33219,
+      "sha256": "0fd4a951a88b4de99d5cffe53d282d47278af3a36f97eca8357f4479fd597921"
+    }
+  ]
+}

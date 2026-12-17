@@ -1,0 +1,353 @@
+{
+  "schema": "renewable-forecast-eval.report",
+  "schema_version": "1.0",
+  "tool": {
+    "name": "renewable-forecast-eval",
+    "version": "1.0.0"
+  },
+  "generated_at": "2026-12-17T19:01:39Z",
+  "parameters": {
+    "input": "sample.csv",
+    "columns": {
+      "time": "time",
+      "forecast": "forecast",
+      "actual": "actual",
+      "site": "site",
+      "capacity": "capacity",
+      "lead_time": "lead_time",
+      "forecast_type": "forecast_type",
+      "split": null,
+      "features": [],
+      "norm_params": []
+    },
+    "capacity_mw": null,
+    "capacity_source": "column",
+    "capacity_fallback_mw": null,
+    "accuracy_thresholds": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25
+    ],
+    "windows": [
+      "00:00-06:00",
+      "06:00-12:00",
+      "12:00-18:00",
+      "18:00-24:00"
+    ],
+    "mape_zero_eps": 1e-09,
+    "direction": false,
+    "direction_deadband": 0.01,
+    "lead_time": null,
+    "fail_on": "never"
+  },
+  "summary": {
+    "n_rows_total": 6,
+    "n_rows_evaluated": 6,
+    "n_rows_skipped": 0,
+    "n_sites": 2,
+    "n_days": 2,
+    "n_windows": 2,
+    "capacity_mw": 150.0,
+    "capacity_source": "column",
+    "severity_counts": {
+      "error": 0,
+      "warn": 0,
+      "info": 0
+    },
+    "findings_total": 0,
+    "max_severity": 0,
+    "verdict": "pass",
+    "verdict_cn": "未命中任何启发式问题"
+  },
+  "overall": {
+    "n": 6,
+    "mae": 2.6666666666666665,
+    "rmse": 2.943920288775949,
+    "nrmse": 0.019626135258506327,
+    "nrmse_pct": 1.9626135258506328,
+    "accuracy": 0.9803738647414937,
+    "accuracy_pct": 98.03738647414937,
+    "bias": 0.0,
+    "bias_pct_cap": 0.0,
+    "mape": 5.866128465507348,
+    "mape_valid_n": 6,
+    "mape_zero_n": 0,
+    "correlation": 0.9971310608593784,
+    "capacity_mw": 150.0,
+    "qualified_rates": {
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.15": 1.0,
+      "0.2": 1.0,
+      "0.25": 1.0
+    },
+    "qualified_rates_pct": {
+      "0.05": 100.0,
+      "0.1": 100.0,
+      "0.15": 100.0,
+      "0.2": 100.0,
+      "0.25": 100.0
+    },
+    "persistence": {
+      "n_pairs": 4,
+      "mae": 25.25,
+      "rmse": 35.69663849720307,
+      "mse": 1274.25,
+      "rmse_forecast": 3.3166247903554,
+      "mse_forecast": 11.0,
+      "rmse_skill_score": 0.9070885962941506,
+      "skill_score": 0.9913674710614087
+    }
+  },
+  "by_site": {
+    "S1": {
+      "n": 3,
+      "mae": 2.0,
+      "rmse": 2.160246899469287,
+      "nrmse": 0.02160246899469287,
+      "nrmse_pct": 2.160246899469287,
+      "accuracy": 0.9783975310053071,
+      "accuracy_pct": 97.83975310053071,
+      "bias": 1.3333333333333333,
+      "bias_pct_cap": 1.333333333333333,
+      "mape": 6.908831908831908,
+      "mape_valid_n": 3,
+      "mape_zero_n": 0,
+      "correlation": 0.995537585376643,
+      "capacity_mw": 100.0,
+      "qualified_rates": {
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.15": 1.0,
+        "0.2": 1.0,
+        "0.25": 1.0
+      },
+      "qualified_rates_pct": {
+        "0.05": 100.0,
+        "0.1": 100.0,
+        "0.15": 100.0,
+        "0.2": 100.0,
+        "0.25": 100.0
+      },
+      "persistence": {
+        "n_pairs": 2,
+        "mae": 17.0,
+        "rmse": 19.235384061671343,
+        "mse": 370.0,
+        "rmse_forecast": 2.23606797749979,
+        "mse_forecast": 5.0,
+        "rmse_skill_score": 0.8837523612561807,
+        "skill_score": 0.9864864864864865
+      }
+    },
+    "S2": {
+      "n": 3,
+      "mae": 3.3333333333333335,
+      "rmse": 3.559026084010437,
+      "nrmse": 0.017795130420052187,
+      "nrmse_pct": 1.7795130420052188,
+      "accuracy": 0.9822048695799478,
+      "accuracy_pct": 98.22048695799478,
+      "bias": -1.3333333333333333,
+      "bias_pct_cap": -0.6666666666666665,
+      "mape": 4.823425022182786,
+      "mape_valid_n": 3,
+      "mape_zero_n": 0,
+      "correlation": 0.9974882146389699,
+      "capacity_mw": 200.0,
+      "qualified_rates": {
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.15": 1.0,
+        "0.2": 1.0,
+        "0.25": 1.0
+      },
+      "qualified_rates_pct": {
+        "0.05": 100.0,
+        "0.1": 100.0,
+        "0.15": 100.0,
+        "0.2": 100.0,
+        "0.25": 100.0
+      },
+      "persistence": {
+        "n_pairs": 2,
+        "mae": 33.5,
+        "rmse": 46.674404120459855,
+        "mse": 2178.5,
+        "rmse_forecast": 4.123105625617661,
+        "mse_forecast": 17.0,
+        "rmse_skill_score": 0.9116623831987972,
+        "skill_score": 0.9921964654578839
+      }
+    }
+  },
+  "by_day": {
+    "2026-01-01": {
+      "n": 3,
+      "mae": 2.0,
+      "rmse": 2.160246899469287,
+      "nrmse": 0.02160246899469287,
+      "nrmse_pct": 2.160246899469287,
+      "accuracy": 0.9783975310053071,
+      "accuracy_pct": 97.83975310053071,
+      "bias": 1.3333333333333333,
+      "bias_pct_cap": 1.333333333333333,
+      "mape": 6.908831908831908,
+      "mape_valid_n": 3,
+      "mape_zero_n": 0,
+      "correlation": 0.995537585376643,
+      "capacity_mw": 100.0,
+      "qualified_rates": {
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.15": 1.0,
+        "0.2": 1.0,
+        "0.25": 1.0
+      },
+      "qualified_rates_pct": {
+        "0.05": 100.0,
+        "0.1": 100.0,
+        "0.15": 100.0,
+        "0.2": 100.0,
+        "0.25": 100.0
+      },
+      "persistence": {
+        "n_pairs": 2,
+        "mae": 17.0,
+        "rmse": 19.235384061671343,
+        "mse": 370.0,
+        "rmse_forecast": 2.23606797749979,
+        "mse_forecast": 5.0,
+        "rmse_skill_score": 0.8837523612561807,
+        "skill_score": 0.9864864864864865
+      }
+    },
+    "2026-01-02": {
+      "n": 3,
+      "mae": 3.3333333333333335,
+      "rmse": 3.559026084010437,
+      "nrmse": 0.017795130420052187,
+      "nrmse_pct": 1.7795130420052188,
+      "accuracy": 0.9822048695799478,
+      "accuracy_pct": 98.22048695799478,
+      "bias": -1.3333333333333333,
+      "bias_pct_cap": -0.6666666666666665,
+      "mape": 4.823425022182786,
+      "mape_valid_n": 3,
+      "mape_zero_n": 0,
+      "correlation": 0.9974882146389699,
+      "capacity_mw": 200.0,
+      "qualified_rates": {
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.15": 1.0,
+        "0.2": 1.0,
+        "0.25": 1.0
+      },
+      "qualified_rates_pct": {
+        "0.05": 100.0,
+        "0.1": 100.0,
+        "0.15": 100.0,
+        "0.2": 100.0,
+        "0.25": 100.0
+      },
+      "persistence": {
+        "n_pairs": 2,
+        "mae": 33.5,
+        "rmse": 46.674404120459855,
+        "mse": 2178.5,
+        "rmse_forecast": 4.123105625617661,
+        "mse_forecast": 17.0,
+        "rmse_skill_score": 0.9116623831987972,
+        "skill_score": 0.9921964654578839
+      }
+    }
+  },
+  "by_time_window": {
+    "00:00-06:00": {
+      "n": 4,
+      "mae": 2.0,
+      "rmse": 2.1213203435596424,
+      "nrmse": 0.014142135623730949,
+      "nrmse_pct": 1.414213562373095,
+      "accuracy": 0.9858578643762691,
+      "accuracy_pct": 98.58578643762691,
+      "bias": 0.5,
+      "bias_pct_cap": 0.3333333333333333,
+      "mape": 6.269928484214199,
+      "mape_valid_n": 4,
+      "mape_zero_n": 0,
+      "correlation": 0.9891699101054129,
+      "capacity_mw": 150.0,
+      "qualified_rates": {
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.15": 1.0,
+        "0.2": 1.0,
+        "0.25": 1.0
+      },
+      "qualified_rates_pct": {
+        "0.05": 100.0,
+        "0.1": 100.0,
+        "0.15": 100.0,
+        "0.2": 100.0,
+        "0.25": 100.0
+      },
+      "persistence": {
+        "n_pairs": 2,
+        "mae": 4.5,
+        "rmse": 5.70087712549569,
+        "mse": 32.5,
+        "rmse_forecast": 2.23606797749979,
+        "mse_forecast": 5.0,
+        "rmse_skill_score": 0.6077677297236319,
+        "skill_score": 0.8461538461538461
+      }
+    },
+    "12:00-18:00": {
+      "n": 2,
+      "mae": 4.0,
+      "rmse": 4.123105625617661,
+      "nrmse": 0.02748737083745107,
+      "nrmse_pct": 2.748737083745107,
+      "accuracy": 0.9725126291625489,
+      "accuracy_pct": 97.25126291625489,
+      "bias": -1.0,
+      "bias_pct_cap": -0.6666666666666666,
+      "mape": 5.058528428093646,
+      "mape_valid_n": 2,
+      "mape_zero_n": 0,
+      "correlation": 1.0,
+      "capacity_mw": 150.0,
+      "qualified_rates": {
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.15": 1.0,
+        "0.2": 1.0,
+        "0.25": 1.0
+      },
+      "qualified_rates_pct": {
+        "0.05": 100.0,
+        "0.1": 100.0,
+        "0.15": 100.0,
+        "0.2": 100.0,
+        "0.25": 100.0
+      },
+      "persistence": {
+        "n_pairs": 2,
+        "mae": 46.0,
+        "rmse": 50.15974481593781,
+        "mse": 2516.0,
+        "rmse_forecast": 4.123105625617661,
+        "mse_forecast": 17.0,
+        "rmse_skill_score": 0.9178005063473214,
+        "skill_score": 0.9932432432432432
+      }
+    }
+  },
+  "findings": [],
+  "by_rule": {},
+  "disclaimer": "所有泄漏与质量检查均为启发式初筛，不是对数据或模型的判决；指标口径须结合当地电网/合同/标准确认。"
+}
